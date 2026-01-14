@@ -13,4 +13,13 @@ var StatusCodes;
     StatusCodes[StatusCodes["NOT_FOUND"] = 404] = "NOT_FOUND";
     StatusCodes[StatusCodes["INTERNAL_ERROR"] = 500] = "INTERNAL_ERROR";
 })(StatusCodes || (StatusCodes = {}));
+// any, unknown, void, Null, Undefined, Never
+let a = 10;
+let b = 10;
+function newFunction() {
+    console.log("This function does not return anything");
+}
+let c = null;
+let newVal = "Hello";
+newVal = null;
 //# sourceMappingURL=enums.js.map
