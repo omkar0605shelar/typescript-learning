@@ -46,8 +46,40 @@ class newClass5 {
     name;
     constructor(name) {
         this.name = name;
+        this.name = name;
+    }
+    newFunc() {
+        console.log(this.name);
     }
 }
 const obj4 = new newClass5("Omkar");
 console.log(obj4.name);
+//getters and setters
+class gettersAndSetters {
+    name;
+    constructor(name) {
+        this.name = name;
+    }
+    get nameMethod() {
+        return this.name;
+    }
+    set newName(value) {
+        this.name = value;
+    }
+}
+const obj6 = new gettersAndSetters("Omkar");
+obj6.nameMethod;
+// static members
+class staticMembers {
+    static a = 12;
+}
+console.log(staticMembers.a);
+// abstract classes
+class newAbstractClass {
+}
+class newClass7 extends newAbstractClass {
+    abstractMethod() {
+        console.log("abstract method imlemented");
+    }
+}
 //# sourceMappingURL=classesAndObjects.js.map
